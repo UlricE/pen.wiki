@@ -8,4 +8,3 @@
 [HOWTO]
 [Manpages]
 
-[[members limit=20]]
