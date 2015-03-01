@@ -6,6 +6,8 @@
 
 [[Running Pen as a native Windows service]]
 
+[[Pen and Systemd]]
+
 [[HOWTO]]
 
 [[Manpages]]
