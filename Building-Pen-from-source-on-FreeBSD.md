@@ -12,8 +12,8 @@ Just for fun, let's see what's already available:
 But we don't want an obsolete version.
 
     pkg install gcc
-    tar zxfv pen-0.25.1.tar.gz
-    cd pen-0.25.1
+    tar zxfv pen-0.27.1.tar.gz
+    cd pen-0.27.1
     ./configure
     make
 
