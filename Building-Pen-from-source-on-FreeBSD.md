@@ -14,7 +14,7 @@ But we don't want an obsolete version.
     pkg install gcc
     tar zxfv pen-0.25.1.tar.gz
     cd pen-0.25.1
-    ./configure --with-poll --with-kqueue
+    ./configure
     make
 
 Testing:
