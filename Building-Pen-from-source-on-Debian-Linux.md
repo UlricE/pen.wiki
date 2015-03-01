@@ -1,6 +1,6 @@
 Debian jessie/sid
 
-N.B: Debian keeps up pretty well with releases, so there may usually be no reason to build from source. At the time of writing, this is the most recent release:
+N.B: Debian keeps up pretty well with releases, so there may usually be no reason to build from source. At the time of writing, this is the version in sid:
 
     root@debian:~/penloadbalancer-code# apt-cache show pen|grep Version
     Version: 0.25.1-1
@@ -8,9 +8,9 @@ N.B: Debian keeps up pretty well with releases, so there may usually be no reaso
 However, here's how one would go about it:
 
     apt-get install gcc
-    tar zxfv pen-0.25.1.tar.gz
-    cd pen-0.25.1
-    ./configure --with-poll
+    tar zxfv pen-0.27.1.tar.gz
+    cd pen-0.27.1
+    ./configure
     make
 
 Testing:
