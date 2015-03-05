@@ -2,7 +2,13 @@ The following instructions assume the the build host is "pristine" and therefore
 
 Several distributions have well maintained Pen packages, which may make building from source unnecessary.
 
-The following instructions assume that the source archive has already been downloaded.
+The following instructions assume that the source archive has already been downloaded. Tarballs are available here:
+
+[http://siag.nu/pub/pen/]
+
+And here:
+
+[https://sourceforge.net/projects/penloadbalancer/files/]
 
 - [[Building Pen from source on Debian Linux]]
 - [[Building Pen from source on CentOS Linux]]
