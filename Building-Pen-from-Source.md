@@ -4,11 +4,11 @@ Several distributions have well maintained Pen packages, which may make building
 
 The following instructions assume that the source archive has already been downloaded. Tarballs are available here:
 
-[http://siag.nu/pub/pen/]
+http://siag.nu/pub/pen/
 
 And here:
 
-[https://sourceforge.net/projects/penloadbalancer/files/]
+https://sourceforge.net/projects/penloadbalancer/files/
 
 - [[Building Pen from source on Debian Linux]]
 - [[Building Pen from source on CentOS Linux]]
