@@ -7,9 +7,9 @@ The first step is to bootstrap pkg, if it hasn't already been done:
 Just for fun, let's see what's already available:
 
     root@freebsd:~ # pkg search pen|grep ^pen-
-    pen-0.18.0
+    pen-0.27.5
 
-But we don't want an obsolete version, we want bleeding edge.
+That's quite recent. But we want bleeding edge.
 
     pkg install automake autoconf gcc git
     mkdir Git
