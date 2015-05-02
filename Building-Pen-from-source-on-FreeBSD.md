@@ -7,13 +7,13 @@ The first step is to bootstrap pkg, if it hasn't already been done:
 Just for fun, let's see what's already available:
 
     root@freebsd:~ # pkg search pen|grep ^pen-
-    pen-0.18.0
+    pen-0.27.5
 
-But we don't want an obsolete version.
+Which is the most recent release at the time of writing. But we want to build ourselves anyway:
 
     pkg install gcc
-    tar zxfv pen-0.27.1.tar.gz
-    cd pen-0.27.1
+    tar zxfv pen-0.27.5.tar.gz
+    cd pen-0.27.5
     ./configure
     make
 
