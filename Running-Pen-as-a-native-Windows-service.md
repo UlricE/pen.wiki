@@ -3,8 +3,8 @@ Pen 0.26.0 and up can be built as a native Windows service, i.e. no dependency o
 This example is for cross-compiling with Mingw under Debian. YMMV, etc.
 
     apt-get install mingw-w64
-    tar zxfv pen-0.27.0.tar.gz
-    cd pen-0.27.0
+    tar zxfv pen-0.28.0.tar.gz
+    cd pen-0.28.0
     make -f Makefile.win
 
 This will create pen64.exe (64-bit) in the X64 directory and pen32.exe (32-bit) in the X86 directory. Copy one of the executables to a directory (called \pen in this example) on your server. Open a cmd window and type:
