@@ -40,19 +40,19 @@ Rob Stradling proposed this approach for Nginx:
 > It occurs to me that the same result could be achieved without having to put
 > the downloading/caching code inside the webserver. A cronjob could run a
 > shell script that…
-> – runs the OpenSSL command-line tool to download the appropriate OCSP
+> * runs the OpenSSL command-line tool to download the appropriate OCSP
 > Responses, saving them to the hard disk.
-> – signals the webserver to reload its config file.
+> * signals the webserver to reload its config file.
 >
 > With this cronjob-based approach, the webserver would only require a small
 > amount of new code:
-> – a new config directive for specifying the filename of an OCSP Response (or
+> * a new config directive for specifying the filename of an OCSP Response (or
 > perhaps the code could just look for .ors: if present, use
 > it for Stapling; if absent, Stapling is disabled).
-> – code to read the OCSP Response file.
-> – a call to SSL_CTX_set_tlsext_status_cb().
-> – some sanity checks on the OCSP Response (e.g. is it still time-valid?)
-> – a call to SSL_set_tlsext_status_ocsp_resp() to actually staple the OCSP
+> * code to read the OCSP Response file.
+> * a call to SSL_CTX_set_tlsext_status_cb().
+> * some sanity checks on the OCSP Response (e.g. is it still time-valid?)
+> * a call to SSL_set_tlsext_status_ocsp_resp() to actually staple the OCSP
 > Response.
 >
 > This cronjob-based approach should perform better than Apache/mod_ssl’s
