@@ -1,3 +1,5 @@
+(This is for building Pen with Cygwin. To build Pen as a native Windows service, see here: [[Running Pen as a native Windows service]])
+
 Pen was developed on and for Unix-like operating systems. Windows isn't particularly Unix-like, but can be made sufficiently so by the addition of Cygwin.
 
     https://cygwin.com/install.html
