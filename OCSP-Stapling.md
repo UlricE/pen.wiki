@@ -14,10 +14,10 @@ By the way, care to guess what a browser does by default if the certificate vali
 
 There are more problems with OCSP: it creates a lot of traffic to the CA:s, traffic that they have to pay for, making operating a CA more expensive. And the queries disclose to the CA what web sites the user visits. And the queries are typically unencrypted, so anyone with a wiretap knows too. Let’s make a list.
 
- – The user visiting https://shadybusiness.com/ knows (we hope)
- – Shady Business knows
- – Shady Business’ CA knows
- – Every governmental agency on the way from the user to the CA knows
+* The user visiting https://shadybusiness.com/ knows (we hope)
+* Shady Business knows
+* Shady Business’ CA knows
+* Every governmental agency on the way from the user to the CA knows
 
 This is obviously totally broken. It is less secure than if Shady Business had used a self-signed certificate. It is less secure than if Shady Business had used plain http.
 
