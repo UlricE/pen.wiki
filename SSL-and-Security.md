@@ -4,5 +4,5 @@
 
 [[Server Name Indication]]
 
-[[How to get A+ on Qualys SSL Labs Test]]
+[[How to get A plus on Qualys SSL Labs Test]]
 
