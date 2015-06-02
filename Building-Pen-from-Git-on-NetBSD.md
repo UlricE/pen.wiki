@@ -1,6 +1,6 @@
 NetBSD 6.1.5
 
-    export PKG_PATH=ftp://ftp.netbsd.org/pub/pkgsrc/packages/NetBSD/\`uname -p\`/\`uname -r\`/All/
+    export PKG_PATH=ftp://ftp.netbsd.org/pub/pkgsrc/packages/NetBSD/`uname -p`/`uname -r`/All/
     pkg_add automake autoconf gcc git
     mkdir Git
     cd Git
