@@ -34,6 +34,10 @@ The Pen command is the same whether on Linux or *BSD:
 
     sudo ./pen -df -O transparent 192.168.100.11:5001 192.168.101.3
 
-In this example, debian2 is the client with IP 192.168.100.2 and debian3 is the server with IP 192.168.101.3. Pen sits in between with IP addresses 192.168.100.10 and 192.168.101.10. Debian2 and debian3 have static routes set up so they can reach each other through the host running Pen.
+In this example, debian2 is the client with IP 192.168.100.2 and debian3 is the server with IP 192.168.101.3. Pen sits in between with IP addresses 192.168.100.11 and 192.168.101.10. Debian2 and debian3 have static routes set up so they can reach each other through the host running Pen.
 
+The client sees a connection from 192.168.100.2 to 192.168.100.11, while the server sees a connection from 192.168.100.2 to 192.168.101.3.
 
+![Client sees a connection from 192.168.100.2 to 192.168.100.11](images/transparent-client-freebsd.PNG)
+
+![Server sees a connection from 192.168.100.2 to 192.168.101.3](images/transparent-server-freebsd.PNG)
