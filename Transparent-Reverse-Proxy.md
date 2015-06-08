@@ -26,7 +26,7 @@ FreeBSD requires far less in the way of special preparations than Linux did in t
 
 ## OpenBSD
 
-OpenBSD takes first price in the easy mangement department by not requiring any special firewall rules or policy routing whatsoever.
+OpenBSD takes first price in the easy management department by not requiring any special firewall rules or policy routing whatsoever.
 
 ## Starting Pen
 
