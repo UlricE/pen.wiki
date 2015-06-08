@@ -20,7 +20,7 @@ And then a few special routes:
 
 ## FreeBSD
 
-FreeBSD requires far less in the way of special preparations than Linux did in the earlier post; in fact, a single firewall rule is all we need:
+FreeBSD requires far less in the way of special preparations than Linux did; in fact, a single firewall rule is all we need:
 
     ipfw add 10 fwd 127.0.0.1 tcp from any 5001 to any in recv em2
 
