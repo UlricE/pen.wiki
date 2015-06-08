@@ -10,6 +10,8 @@
 
 [[Direct Server Return]]
 
+[[Transparent Reverse Proxy]]
+
 [[SSL and Security]]
 
 [[Suggested configuration file hierarchy]]
