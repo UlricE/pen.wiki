@@ -12,6 +12,8 @@
 
 [[SSL and Security]]
 
+[[Suggested configuration file hierarchy]]
+
 [[HOWTO]]
 
 [[Manpages]]
