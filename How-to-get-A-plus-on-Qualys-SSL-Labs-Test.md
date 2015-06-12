@@ -1,3 +1,5 @@
+![Perfect score from Qualys SSLlabs.com](images/copy-of-Qualys-A+.png)
+
 For this exercise, we’ll throw compatibility with older operating systems and browsers out and only focus on maxing out security.
 
 ## Certificate
