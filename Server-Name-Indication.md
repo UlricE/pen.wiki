@@ -1,4 +1,4 @@
-Server Name Indication is a TLS extension which allows multiple virtual hosts, and multiple digital certificates, to coexist on the same IP address and port. It is among the features destined for Pen 0.27.4.
+Server Name Indication is a TLS extension which allows multiple virtual hosts, and multiple digital certificates, to coexist on the same IP address and port. It is available in Pen since version 0.27.4.
 
 To enable SNI in Pen, all that needs to be done is this line in the configuration file:
 

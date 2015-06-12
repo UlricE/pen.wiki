@@ -1,3 +1,5 @@
+[[Suggested configuration file hierarchy]]
+
 [[Perfect Forward Secrecy]]
 
 [[OCSP Stapling]]
