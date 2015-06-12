@@ -1,6 +1,6 @@
 With the exception of [Direct Server Return](https://github.com/UlricE/pen/wiki/Direct-Server-Return), Pen works as a proxy: a client connects to Pen and Pen opens a new connection to an available server. A side effect of this is that the server can’t see the original client IP address.
 
-For http, and for https where Pen also does SSL termination, the X-Forwarded-For header can be used to communicate the address. It is activated by the -H option and adds the header to the request if it isn’t already there. But this is a web-specific solution and doesn’t work for e.g. mail, where you also want to preserve the client address.
+For http, and for https where Pen also does [SSL termination](https://github.com/UlricE/pen/wiki/SSL-and-Security), the X-Forwarded-For header can be used to communicate the address. It is activated by the -H option and adds the header to the request if it isn’t already there. But this is a web-specific solution and doesn’t work for e.g. mail, where you also want to preserve the client address.
 
 Another solution is the `transparent` option, which makes Pen “spoof” the client’s IP address in its outgoing connection to the backend server. This is supported on Linux, FreeBSD and OpenBSD with various special configuration to be performed on the load balancer host.
 
