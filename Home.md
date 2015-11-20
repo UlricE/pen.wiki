@@ -8,9 +8,11 @@
 
 [[Pen and Systemd]]
 
+[[Transparent Reverse Proxy]]
+
 [[Direct Server Return]]
 
-[[Transparent Reverse Proxy]]
+[[Tarpit support in Pen]]
 
 [[SSL and Security]]
 
