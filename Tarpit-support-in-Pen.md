@@ -11,7 +11,7 @@ Here is an example command line.
 
 Let's go through that option by option.
 
-<code>acl 1 permit 192.168.2.11</code> creates an entry in access list 1 which matches IP address 192.168.2.11. All other IP addresses will be rejected.
+<code>acl 1 permit 192.168.2.11</code> creates an entry in access list 1 which matches IP address 192.168.2.11. All other IP addresses will be rejected, i.e. ignored.
 
 <code>tarpit_acl 1</code> makes Pen use access list 1, the one with 192.168.2.11 as its sole entry, to match destination addresses.
 
@@ -41,7 +41,7 @@ It just hangs. We send SYN, Pen replies with SYN+ACK, we send ACK and think that
 <a href="http://media.siag.nu/2015/11/tar.png"><img src="http://media.siag.nu/2015/11/tar.png" alt="tar" width="600" height="364" class="alignnone size-medium wp-image-267" /></a>
 
 
-Access control lists are a very flexible way to control the tarpit functionality in Pen and have it tarpit every address in a subnet (except those that shouldn't). As an example, think of a network with the following hosts:
+Access control lists are a very flexible way to control the tarpit functionality in Pen and have it tarpit every address in a subnet (except those it shouldn't). As an example, think of a network with the following hosts:
 
     192.168.2.1     gateway
     192.168.2.2     web server 1
