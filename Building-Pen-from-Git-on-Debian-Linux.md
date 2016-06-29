@@ -7,7 +7,7 @@ N.B: Debian keeps up pretty well with releases, so there may usually be no reaso
 
 However, here's how one would go about it:
 
-    apt-get install automake autoconf gcc git
+    apt-get install automake autoconf gcc git make
     mkdir Git
     cd Git
     git clone https://github.com/UlricE/pen.git
